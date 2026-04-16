@@ -1,6 +1,4 @@
-For the CompTIA A+ 220-1102 (Core 2) exam, Objective 1.1 focuses on the fundamental roles, types, and features of various operating systems (OS). Think of the OS as the "middleman" that allows your hardware to talk to your software without them getting into an argument.
-
----
+# Operating System Overview
 
 ## 1. The Primary Functions of an OS
 At its core, an operating system manages the "Three M's":
@@ -31,8 +29,6 @@ The exam covers the "Big Three" in the desktop space:
 ---
 
 ## 3. Mobile Operating Systems
-
-
 * **Android (Google):** Open-source (based on Linux). Used by many manufacturers (Samsung, Pixel). Offers high customizability and an "Open Source" app model.
 * **iOS (Apple):** Closed-source and exclusive to iPhone/iPad. Focuses on security, simplicity, and the "walled garden" app store.
 
@@ -57,7 +53,4 @@ To pass 1.1, you must distinguish between these technical environments:
 
 > **Note for the Exam:** CompTIA often tests your ability to choose the *right* OS for a specific scenario. For example, if a client needs to run proprietary Windows CAD software, suggesting a Chromebook would be a mistake. Always match the hardware and software requirements to the OS capabilities.
 
-
 ---
-
-Source: https://www.youtube.com/watch?v=IhcZqUs1IF8&list=PLG49S3nxzAnn7PDGQ17m5AYbDRhnW7vOb
